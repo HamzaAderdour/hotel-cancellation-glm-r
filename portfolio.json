@@ -1,12 +1,12 @@
 {
-  "title_en": "Hotel Cancellation Modeling and Segmentation in R",
-  "title_fr": "Modélisation des annulations hôtelières et segmentation avec R",
+  "title_en": "Hotel Cancellation and Booking Lead-Time Modeling in R",
+  "title_fr": "Modélisation des annulations et du délai de réservation hôtelière avec R",
   "category": "academic",
-  "domain": "Statistical Modeling & Segmentation",
+  "domain": "Statistical Modeling & Regression",
   "metrics": [
-    "0.87 AUC Logistic Regression",
-    "Gamma GLM + Stepwise AIC",
-    "MCA & HCPC Clustering"
+    "0.871 Test ROC AUC (Logistic GLM)",
+    "85.4% Test Sensitivity",
+    "Gamma Log-Link GLM: ~38-Day MAE"
   ],
   "featured_order": 7
 }
