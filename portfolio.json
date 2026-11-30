@@ -1,0 +1,12 @@
+{
+  "title_en": "Hotel Cancellation Modeling and Segmentation in R",
+  "title_fr": "Modélisation des annulations hôtelières et segmentation avec R",
+  "category": "academic",
+  "domain": "Statistical Modeling & Segmentation",
+  "metrics": [
+    "0.87 AUC Logistic Regression",
+    "Gamma GLM + Stepwise AIC",
+    "MCA & HCPC Clustering"
+  ],
+  "featured_order": 7
+}
