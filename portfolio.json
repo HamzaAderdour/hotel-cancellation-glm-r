@@ -1,12 +1,13 @@
 {
   "title_en": "Hotel Cancellation and Booking Lead-Time Modeling in R",
   "title_fr": "Modélisation des annulations et du délai de réservation hôtelière avec R",
-  "category": "academic",
+  "category": "personal",
   "domain": "Statistical Modeling & Regression",
   "metrics": [
     "0.871 Test ROC AUC (Logistic GLM)",
     "85.4% Test Sensitivity",
     "Gamma Log-Link GLM: ~38-Day MAE"
   ],
-  "featured_order": 7
+  "featured_order": 7,
+  "display_title": "Hotel Cancellation and Booking Lead-Time Modeling in R"
 }
