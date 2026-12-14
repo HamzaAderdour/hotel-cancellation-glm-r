@@ -10,5 +10,7 @@
   ],
   "featured_order": 7,
   "display_title": "Hotel Cancellation and Booking Lead-Time Modeling in R",
-  "cover_image": "assets/cover.jpg"
+  "cover_image": "assets/cover.jpg",
+  "domain_fr": "Modélisation Statistique (R)",
+  "summary_fr": "Modélisation des annulations hôtelières en R par GLM : régression logistique (0,87 d’AUC) et régression Gamma avec Stepwise AIC."
 }
